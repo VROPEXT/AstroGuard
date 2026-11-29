@@ -1,6 +1,6 @@
-# AstroGuard - rapport du 2026-11-28
+# AstroGuard - rapport du 2026-11-29
 
-*78 approches a moins de 0,05 UA dans les 180 prochains jours.*
+*79 approches a moins de 0,05 UA dans les 180 prochains jours.*
 
 Score de risque = sortie du reseau de neurones maison (0 a 1). Les objets marques sont a examiner en priorite ; ce n'est PAS un verdict d'impact, mais un pre-tri.
 
@@ -10,13 +10,13 @@ Score de risque = sortie du reseau de neurones maison (0 a 1). Les objets marque
 | 0.91 **!** | (2022 EF1) | 2027-Mar-04 21:13 | 0.2 LD | 6 m | 10.4 |
 | 0.89 **!** | (2010 JL88) | 2027-May-14 20:52 | 0.3 LD | 16 m | 16.2 |
 | 0.88 **!** | (2019 XF2) | 2026-Dec-04 00:35 | 1.2 LD | 14 m | 10.2 |
-| 0.85 **!** | (2026 WK3) | 2026-Nov-28 10:50 | 1.5 LD | 16 m | 9.2 |
 | 0.81 **!** | (2022 DQ2) | 2027-Feb-26 01:53 | 1.5 LD | 32 m | 20.8 |
 | 0.79 **!** | (2023 FP1) | 2027-Jan-05 02:23 | 5.9 LD | 17 m | 2.7 |
 | 0.77 **!** | (2023 XH3) | 2026-Dec-06 19:09 | 4.5 LD | 14 m | 16.5 |
 | 0.77 **!** | (2025 XN6) | 2026-Dec-12 22:26 | 6.1 LD | 5 m | 12.2 |
 | 0.77 **!** | (2022 GL) | 2027-Apr-02 06:09 | 3.5 LD | 5 m | 7.5 |
 | 0.74 **!** | (2022 EA) | 2027-Mar-07 06:50 | 3.0 LD | 18 m | 15.1 |
+| 0.73 **!** | (2026 WB4) | 2026-Dec-11 17:02 | 7.4 LD | 16 m | 3.0 |
 | 0.71 **!** | (2026 FW12) | 2027-Mar-17 00:34 | 3.5 LD | 13 m | 8.1 |
 | 0.69 **!** | (2012 TF79) | 2027-Feb-26 11:20 | 12.7 LD | 12 m | 0.3 |
 | 0.67 **!** | (2015 DG200) | 2027-Jan-22 12:01 | 3.7 LD | 124 m | 20.0 |
@@ -38,17 +38,17 @@ Pour les objets les mieux classes, on recalcule l'approche a partir des seuls el
 
 | Objet | Date calc. | Dist. calc. | v_rel | MOID |
 |-------|-----------|------------:|------:|-----:|
-| (2026 QQ8) | 2026-11-28 | 14.5 LD | 1.2 km/s | 0.0038 UA |
+| (2026 QQ8) | 2026-11-29 | 14.7 LD | 1.2 km/s | 0.0038 UA |
 | (2022 EF1) | 2027-03-04 | 3.0 LD | 10.4 km/s | 0.0005 UA |
 | (2010 JL88) | 2027-05-14 | 18.3 LD | 16.3 km/s | 0.0009 UA |
 | (2019 XF2) | 2026-12-04 | 3.1 LD | 10.2 km/s | 0.0029 UA |
-| (2026 WK3) | 2026-11-28 | 1.5 LD | 9.1 km/s | 0.0020 UA |
 | (2022 DQ2) | 2027-02-26 | 18.9 LD | 20.8 km/s | 0.0025 UA |
 | (2023 FP1) | 2027-01-05 | 10.5 LD | 2.7 km/s | 0.0153 UA |
 | (2023 XH3) | 2026-12-06 | 18.6 LD | 16.5 km/s | 0.0117 UA |
 | (2025 XN6) | 2026-12-12 | 6.9 LD | 12.2 km/s | 0.0010 UA |
 | (2022 GL) | 2027-04-02 | 6.5 LD | 7.5 km/s | 0.0016 UA |
 | (2022 EA) | 2027-03-07 | 7.2 LD | 15.1 km/s | 0.0076 UA |
+| (2026 WB4) | 2026-12-11 | 7.6 LD | 3.0 km/s | 0.0084 UA |
 | (2026 FW12) | 2027-03-17 | 4.9 LD | 8.1 km/s | 0.0091 UA |
 | (2012 TF79) | 2027-02-18 | 13.8 LD | 0.5 km/s | 0.0315 UA |
 | (2015 DG200) | 2027-01-22 | 3.7 LD | 20.0 km/s | 0.0069 UA |
