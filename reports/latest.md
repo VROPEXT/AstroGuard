@@ -7,7 +7,7 @@ Score de risque = sortie du reseau de neurones maison (0 a 1). Les objets marque
 | Risque | Objet | Date (NASA) | Distance | Diam. est. | v (km/s) |
 |-------:|-------|-------------|---------:|-----------:|---------:|
 | 0.96 **!** | (2026 QQ8) | 2026-Dec-13 13:41 | 3.5 LD | 2 m | 0.2 |
-| 0.93 **!** | (2026 XT4) | 2026-Dec-14 01:02 | 0.6 LD | 11 m | 4.5 |
+| 0.94 **!** | (2026 XT4) | 2026-Dec-14 01:00 | 0.6 LD | 10 m | 4.6 |
 | 0.91 **!** | (2022 EF1) | 2027-Mar-04 21:13 | 0.2 LD | 6 m | 10.4 |
 | 0.89 **!** | (2010 JL88) | 2027-May-14 20:52 | 0.3 LD | 16 m | 16.2 |
 | 0.82 **!** | (2026 WD5) | 2026-Dec-14 10:40 | 3.9 LD | 16 m | 3.1 |
@@ -29,7 +29,7 @@ Score de risque = sortie du reseau de neurones maison (0 a 1). Les objets marque
 | 0.57 **!** | (2010 VQ) | 2026-Dec-12 04:54 | 4.6 LD | 10 m | 4.2 |
 | 0.56 **!** | (2023 TX) | 2027-Jan-17 19:48 | 7.4 LD | 4 m | 7.7 |
 | 0.54 **!** | (2025 AK3) | 2027-Jan-17 15:45 | 5.4 LD | 21 m | 7.0 |
-| 0.54 **!** | (2026 XJ2) | 2026-Dec-12 05:19 | 7.8 LD | 29 m | 14.0 |
+| 0.54 **!** | (2026 XJ2) | 2026-Dec-12 05:19 | 7.8 LD | 30 m | 14.0 |
 | 0.54 **!** | (2011 ES4) | 2027-Mar-13 22:47 | 5.2 LD | 23 m | 7.7 |
 
 ## Verification orbitale (moteur Kepler maison)
@@ -38,7 +38,7 @@ Pour les objets les mieux classes, on recalcule l'approche a partir des seuls el
 
 | Objet | Date calc. | Dist. calc. | v_rel | MOID |
 |-------|-----------|------------:|------:|-----:|
-| (2026 QQ8) | 2026-12-12 | 17.5 LD | 1.3 km/s | 0.0038 UA |
+| (2026 QQ8) | 2026-12-12 | 17.7 LD | 1.4 km/s | 0.0038 UA |
 | (2026 XT4) | 2026-12-14 | 0.7 LD | 4.6 km/s | 0.0014 UA |
 | (2022 EF1) | 2027-03-04 | 3.0 LD | 10.4 km/s | 0.0005 UA |
 | (2010 JL88) | 2027-05-14 | 18.3 LD | 16.3 km/s | 0.0009 UA |
