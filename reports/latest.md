@@ -1,16 +1,13 @@
-# AstroGuard - rapport du 2026-12-13
+# AstroGuard - rapport du 2026-12-15
 
-*87 approches a moins de 0,05 UA dans les 180 prochains jours.*
+*82 approches a moins de 0,05 UA dans les 180 prochains jours.*
 
 Score de risque = sortie du reseau de neurones maison (0 a 1). Les objets marques sont a examiner en priorite ; ce n'est PAS un verdict d'impact, mais un pre-tri.
 
 | Risque | Objet | Date (NASA) | Distance | Diam. est. | v (km/s) |
 |-------:|-------|-------------|---------:|-----------:|---------:|
-| 0.96 **!** | (2026 QQ8) | 2026-Dec-13 13:41 | 3.5 LD | 2 m | 0.2 |
-| 0.94 **!** | (2026 XT4) | 2026-Dec-14 01:00 | 0.6 LD | 10 m | 4.6 |
 | 0.91 **!** | (2022 EF1) | 2027-Mar-04 21:13 | 0.2 LD | 6 m | 10.4 |
 | 0.89 **!** | (2010 JL88) | 2027-May-14 20:52 | 0.3 LD | 16 m | 16.2 |
-| 0.82 **!** | (2026 WD5) | 2026-Dec-14 10:40 | 3.9 LD | 16 m | 3.1 |
 | 0.81 **!** | (2022 DQ2) | 2027-Feb-26 01:53 | 1.5 LD | 32 m | 20.8 |
 | 0.79 **!** | (2023 FP1) | 2027-Jan-05 02:23 | 5.9 LD | 17 m | 2.7 |
 | 0.77 **!** | (2022 GL) | 2027-Apr-02 06:09 | 3.5 LD | 5 m | 7.5 |
@@ -18,6 +15,7 @@ Score de risque = sortie du reseau de neurones maison (0 a 1). Les objets marque
 | 0.71 **!** | (2026 FW12) | 2027-Mar-17 00:34 | 3.5 LD | 13 m | 8.1 |
 | 0.69 **!** | (2012 TF79) | 2027-Feb-26 11:20 | 12.7 LD | 12 m | 0.3 |
 | 0.67 **!** | (2015 DG200) | 2027-Jan-22 12:01 | 3.7 LD | 124 m | 20.0 |
+| 0.67 **!** | (2026 XP5) | 2027-Jan-03 14:05 | 2.1 LD | 28 m | 7.1 |
 | 0.65 **!** | (2022 BB2) | 2027-Jan-23 21:17 | 6.6 LD | 17 m | 16.3 |
 | 0.64 **!** | (2024 JH1) | 2027-Apr-24 17:54 | 3.2 LD | 18 m | 6.0 |
 | 0.64 **!** | (2021 TG14) | 2027-Apr-16 06:39 | 6.8 LD | 8 m | 12.3 |
@@ -29,8 +27,10 @@ Score de risque = sortie du reseau de neurones maison (0 a 1). Les objets marque
 | 0.54 **!** | (2011 ES4) | 2027-Mar-13 22:47 | 5.2 LD | 23 m | 7.7 |
 | 0.52 **!** | (2026 FU) | 2027-Mar-23 20:20 | 11.4 LD | 11 m | 3.3 |
 | 0.51 **!** | (2020 DS3) | 2027-Feb-14 03:49 | 6.6 LD | 23 m | 6.7 |
-| 0.49  | (2026 XS) | 2026-Dec-13 05:14 | 6.5 LD | 23 m | 10.6 |
-| 0.49  | (2026 XY) | 2026-Dec-16 05:17 | 7.7 LD | 34 m | 16.1 |
+| 0.48  | (2025 DL8) | 2027-Mar-06 23:33 | 6.3 LD | 32 m | 6.7 |
+| 0.48  | (2014 JU15) | 2027-May-02 15:59 | 1.8 LD | 39 m | 9.7 |
+| 0.47  | (2026 DS8) | 2027-Feb-26 09:34 | 13.0 LD | 18 m | 17.5 |
+| 0.46  | (2026 XY) | 2026-Dec-16 05:17 | 7.7 LD | 36 m | 16.1 |
 
 ## Verification orbitale (moteur Kepler maison)
 
@@ -38,11 +38,8 @@ Pour les objets les mieux classes, on recalcule l'approche a partir des seuls el
 
 | Objet | Date calc. | Dist. calc. | v_rel | MOID |
 |-------|-----------|------------:|------:|-----:|
-| (2026 QQ8) | 2026-12-13 | 17.9 LD | 1.4 km/s | 0.0038 UA |
-| (2026 XT4) | 2026-12-14 | 0.7 LD | 4.6 km/s | 0.0014 UA |
 | (2022 EF1) | 2027-03-04 | 3.0 LD | 10.4 km/s | 0.0005 UA |
 | (2010 JL88) | 2027-05-14 | 18.3 LD | 16.3 km/s | 0.0009 UA |
-| (2026 WD5) | 2026-12-14 | 3.9 LD | 3.1 km/s | 0.0016 UA |
 | (2022 DQ2) | 2027-02-26 | 18.9 LD | 20.8 km/s | 0.0025 UA |
 | (2023 FP1) | 2027-01-05 | 10.5 LD | 2.7 km/s | 0.0153 UA |
 | (2022 GL) | 2027-04-02 | 6.5 LD | 7.5 km/s | 0.0016 UA |
@@ -50,9 +47,12 @@ Pour les objets les mieux classes, on recalcule l'approche a partir des seuls el
 | (2026 FW12) | 2027-03-17 | 4.9 LD | 8.1 km/s | 0.0091 UA |
 | (2012 TF79) | 2027-02-18 | 13.8 LD | 0.5 km/s | 0.0315 UA |
 | (2015 DG200) | 2027-01-22 | 3.7 LD | 20.0 km/s | 0.0069 UA |
+| (2026 XP5) | 2027-01-03 | 2.2 LD | 7.2 km/s | 0.0054 UA |
 | (2022 BB2) | 2027-01-23 | 18.7 LD | 16.3 km/s | 0.0107 UA |
 | (2024 JH1) | 2027-04-24 | 3.3 LD | 6.0 km/s | 0.0084 UA |
 | (2021 TG14) | 2027-04-16 | 12.9 LD | 12.2 km/s | 0.0017 UA |
+| (2010 TK) | 2027-03-15 | 18.2 LD | 11.4 km/s | 0.0056 UA |
+| (2019 HS) | 2027-04-29 | 7.3 LD | 6.8 km/s | 0.0093 UA |
 
 ---
 LD = distance lunaire (~384 400 km). Donnees : JPL/NASA (CAD, Sentry, SBDB). Calculs : AstroGuard.
