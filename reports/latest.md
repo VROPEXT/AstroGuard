@@ -1,17 +1,17 @@
-# AstroGuard - rapport du 2026-12-20
+# AstroGuard - rapport du 2026-12-21
 
-*93 approches a moins de 0,05 UA dans les 180 prochains jours.*
+*91 approches a moins de 0,05 UA dans les 180 prochains jours.*
 
 Score de risque = sortie du reseau de neurones maison (0 a 1). Les objets marques sont a examiner en priorite ; ce n'est PAS un verdict d'impact, mais un pre-tri.
 
 | Risque | Objet | Date (NASA) | Distance | Diam. est. | v (km/s) |
 |-------:|-------|-------------|---------:|-----------:|---------:|
-| 0.95 **!** | (2026 YP) | 2026-Dec-27 10:02 | 1.4 LD | 5 m | 2.0 |
+| 0.95 **!** | (2026 YP) | 2026-Dec-27 10:05 | 1.4 LD | 5 m | 2.0 |
 | 0.91 **!** | (2022 EF1) | 2027-Mar-04 21:13 | 0.2 LD | 6 m | 10.4 |
 | 0.89 **!** | (2010 JL88) | 2027-May-14 20:52 | 0.3 LD | 16 m | 16.2 |
 | 0.81 **!** | (2022 DQ2) | 2027-Feb-26 01:53 | 1.5 LD | 32 m | 20.8 |
+| 0.79 **!** | (2026 YO1) | 2026-Dec-23 18:44 | 2.5 LD | 8 m | 5.9 |
 | 0.79 **!** | (2023 FP1) | 2027-Jan-05 02:23 | 5.9 LD | 17 m | 2.7 |
-| 0.78 **!** | (2026 YO1) | 2026-Dec-23 18:43 | 2.5 LD | 9 m | 5.9 |
 | 0.77 **!** | (2022 GL) | 2027-Apr-02 06:09 | 3.5 LD | 5 m | 7.5 |
 | 0.74 **!** | (2022 EA) | 2027-Mar-07 06:50 | 3.0 LD | 18 m | 15.1 |
 | 0.71 **!** | (2026 FW12) | 2027-Mar-17 00:34 | 3.5 LD | 13 m | 8.1 |
@@ -42,8 +42,8 @@ Pour les objets les mieux classes, on recalcule l'approche a partir des seuls el
 | (2022 EF1) | 2027-03-04 | 3.0 LD | 10.4 km/s | 0.0005 UA |
 | (2010 JL88) | 2027-05-14 | 18.3 LD | 16.3 km/s | 0.0009 UA |
 | (2022 DQ2) | 2027-02-26 | 18.9 LD | 20.8 km/s | 0.0025 UA |
-| (2023 FP1) | 2027-01-05 | 10.5 LD | 2.7 km/s | 0.0153 UA |
 | (2026 YO1) | 2026-12-23 | 2.5 LD | 5.9 km/s | 0.0015 UA |
+| (2023 FP1) | 2027-01-05 | 10.5 LD | 2.7 km/s | 0.0153 UA |
 | (2022 GL) | 2027-04-02 | 6.5 LD | 7.5 km/s | 0.0016 UA |
 | (2022 EA) | 2027-03-07 | 7.2 LD | 15.1 km/s | 0.0076 UA |
 | (2026 FW12) | 2027-03-17 | 4.9 LD | 8.1 km/s | 0.0091 UA |
