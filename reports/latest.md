@@ -1,6 +1,6 @@
-# AstroGuard - rapport du 2026-12-21
+# AstroGuard - rapport du 2026-12-22
 
-*91 approches a moins de 0,05 UA dans les 180 prochains jours.*
+*89 approches a moins de 0,05 UA dans les 180 prochains jours.*
 
 Score de risque = sortie du reseau de neurones maison (0 a 1). Les objets marques sont a examiner en priorite ; ce n'est PAS un verdict d'impact, mais un pre-tri.
 
