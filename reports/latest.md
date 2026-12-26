@@ -1,4 +1,4 @@
-# AstroGuard - rapport du 2026-12-25
+# AstroGuard - rapport du 2026-12-26
 
 *82 approches a moins de 0,05 UA dans les 180 prochains jours.*
 
