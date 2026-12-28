@@ -1,4 +1,4 @@
-# AstroGuard - rapport du 2026-12-27
+# AstroGuard - rapport du 2026-12-28
 
 *81 approches a moins de 0,05 UA dans les 180 prochains jours.*
 
@@ -6,10 +6,10 @@ Score de risque = sortie du reseau de neurones maison (0 a 1). Les objets marque
 
 | Risque | Objet | Date (NASA) | Distance | Diam. est. | v (km/s) |
 |-------:|-------|-------------|---------:|-----------:|---------:|
-| 0.95 **!** | (2026 YP) | 2026-Dec-27 10:04 | 1.4 LD | 5 m | 2.0 |
 | 0.91 **!** | (2022 EF1) | 2027-Mar-04 21:13 | 0.2 LD | 6 m | 10.4 |
+| 0.90 **!** | (2026 YP2) | 2026-Dec-29 12:24 | 1.1 LD | 13 m | 14.6 |
 | 0.89 **!** | (2010 JL88) | 2027-May-14 20:52 | 0.3 LD | 16 m | 16.2 |
-| 0.89 **!** | (2026 YP2) | 2026-Dec-29 12:22 | 1.1 LD | 14 m | 14.6 |
+| 0.85 **!** | (2021 WN2) | 2027-Jun-25 19:41 | 1.4 LD | 16 m | 7.2 |
 | 0.81 **!** | (2022 DQ2) | 2027-Feb-26 01:53 | 1.5 LD | 32 m | 20.8 |
 | 0.79 **!** | (2023 FP1) | 2027-Jan-05 02:23 | 5.9 LD | 17 m | 2.7 |
 | 0.77 **!** | (2022 GL) | 2027-Apr-02 06:09 | 3.5 LD | 5 m | 7.5 |
@@ -38,10 +38,10 @@ Pour les objets les mieux classes, on recalcule l'approche a partir des seuls el
 
 | Objet | Date calc. | Dist. calc. | v_rel | MOID |
 |-------|-----------|------------:|------:|-----:|
-| (2026 YP) | 2026-12-28 | 1.8 LD | 2.0 km/s | 0.0037 UA |
 | (2022 EF1) | 2027-03-04 | 3.0 LD | 10.4 km/s | 0.0005 UA |
-| (2010 JL88) | 2027-05-14 | 18.3 LD | 16.3 km/s | 0.0009 UA |
 | (2026 YP2) | 2026-12-29 | 1.1 LD | 14.6 km/s | 0.0022 UA |
+| (2010 JL88) | 2027-05-14 | 18.3 LD | 16.3 km/s | 0.0009 UA |
+| (2021 WN2) | 2027-06-25 | 10.4 LD | 7.2 km/s | 0.0019 UA |
 | (2022 DQ2) | 2027-02-26 | 18.9 LD | 20.8 km/s | 0.0025 UA |
 | (2023 FP1) | 2027-01-05 | 10.5 LD | 2.7 km/s | 0.0153 UA |
 | (2022 GL) | 2027-04-02 | 6.5 LD | 7.5 km/s | 0.0016 UA |
