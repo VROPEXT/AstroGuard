@@ -1,15 +1,15 @@
-# AstroGuard - rapport du 2026-12-29
+# AstroGuard - rapport du 2026-12-30
 
-*80 approches a moins de 0,05 UA dans les 180 prochains jours.*
+*79 approches a moins de 0,05 UA dans les 180 prochains jours.*
 
 Score de risque = sortie du reseau de neurones maison (0 a 1). Les objets marques sont a examiner en priorite ; ce n'est PAS un verdict d'impact, mais un pre-tri.
 
 | Risque | Objet | Date (NASA) | Distance | Diam. est. | v (km/s) |
 |-------:|-------|-------------|---------:|-----------:|---------:|
 | 0.91 **!** | (2022 EF1) | 2027-Mar-04 21:13 | 0.2 LD | 6 m | 10.4 |
-| 0.90 **!** | (2026 YP2) | 2026-Dec-29 12:24 | 1.1 LD | 13 m | 14.6 |
 | 0.89 **!** | (2010 JL88) | 2027-May-14 20:52 | 0.3 LD | 16 m | 16.2 |
 | 0.85 **!** | (2021 WN2) | 2027-Jun-25 19:41 | 1.4 LD | 16 m | 7.2 |
+| 0.83 **!** | (2026 YA3) | 2026-Dec-30 07:07 | 1.8 LD | 12 m | 9.6 |
 | 0.81 **!** | (2022 DQ2) | 2027-Feb-26 01:53 | 1.5 LD | 32 m | 20.8 |
 | 0.79 **!** | (2023 FP1) | 2027-Jan-05 02:23 | 5.9 LD | 17 m | 2.7 |
 | 0.77 **!** | (2022 GL) | 2027-Apr-02 06:09 | 3.5 LD | 5 m | 7.5 |
@@ -25,12 +25,12 @@ Score de risque = sortie du reseau de neurones maison (0 a 1). Les objets marque
 | 0.60 **!** | (2019 HS) | 2027-Apr-29 02:16 | 4.2 LD | 13 m | 6.8 |
 | 0.57 **!** | (2009 HC) | 2027-Apr-09 23:37 | 6.2 LD | 42 m | 4.1 |
 | 0.56 **!** | (2023 TX) | 2027-Jan-17 19:48 | 7.4 LD | 4 m | 7.7 |
+| 0.55 **!** | (2017 YL5) | 2026-Dec-30 08:48 | 3.8 LD | 62 m | 20.7 |
 | 0.54 **!** | (2025 AK3) | 2027-Jan-17 15:45 | 5.4 LD | 21 m | 7.0 |
 | 0.54 **!** | (2011 ES4) | 2027-Mar-13 22:47 | 5.2 LD | 23 m | 7.7 |
 | 0.52 **!** | (2026 FU) | 2027-Mar-23 20:20 | 11.4 LD | 11 m | 3.3 |
 | 0.51 **!** | (2020 DS3) | 2027-Feb-14 03:49 | 6.6 LD | 23 m | 6.7 |
 | 0.48  | (2025 DL8) | 2027-Mar-06 23:33 | 6.3 LD | 32 m | 6.7 |
-| 0.48  | (2014 JU15) | 2027-May-02 15:59 | 1.8 LD | 39 m | 9.7 |
 
 ## Verification orbitale (moteur Kepler maison)
 
@@ -39,9 +39,9 @@ Pour les objets les mieux classes, on recalcule l'approche a partir des seuls el
 | Objet | Date calc. | Dist. calc. | v_rel | MOID |
 |-------|-----------|------------:|------:|-----:|
 | (2022 EF1) | 2027-03-04 | 3.0 LD | 10.4 km/s | 0.0005 UA |
-| (2026 YP2) | 2026-12-29 | 1.1 LD | 14.6 km/s | 0.0022 UA |
 | (2010 JL88) | 2027-05-14 | 18.3 LD | 16.3 km/s | 0.0009 UA |
 | (2021 WN2) | 2027-06-25 | 10.4 LD | 7.2 km/s | 0.0019 UA |
+| (2026 YA3) | 2026-12-30 | 1.9 LD | 9.6 km/s | 0.0030 UA |
 | (2022 DQ2) | 2027-02-26 | 18.9 LD | 20.8 km/s | 0.0025 UA |
 | (2023 FP1) | 2027-01-05 | 10.5 LD | 2.7 km/s | 0.0153 UA |
 | (2022 GL) | 2027-04-02 | 6.5 LD | 7.5 km/s | 0.0016 UA |
